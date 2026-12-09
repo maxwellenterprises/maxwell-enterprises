@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maxwell Enterprises — a growing digital-first business bringing together digital products, Instagram services and LuxeGlam.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Maxwell Enterprises | Building What's Next</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Maxwell Enterprises home">
+      <span class="brand-mark">M</span>
+      <span>MAXWELL <b>ENTERPRISES</b></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#divisions">Our Businesses</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> ONE VISION. THREE DIVISIONS.</p>
+        <h1>Building what's next.<br><em>Creating value today.</em></h1>
+        <p class="hero-copy">A growing business ecosystem bringing together digital products, social media services and lifestyle accessories under one identity.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#divisions">Explore our businesses <span>↗</span></a>
+          <a class="text-link" href="#about">Discover Maxwell <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-side" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card"><span class="core-letter">M</span><span class="core-caption">MAXWELL<br>ENTERPRISES</span></div>
+        <span class="orbit-tag tag-one">DIGITAL</span>
+        <span class="orbit-tag tag-two">CREATIVITY</span>
+        <span class="orbit-tag tag-three">LIFESTYLE</span>
+      </div>
+      <div class="hero-bottom"><span>INDEPENDENT THINKING</span><span>●</span><span>CONNECTED BUSINESSES</span><span>●</span><span>FORWARD MOMENTUM</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label">01 / WHO WE ARE</div>
+      <div class="intro-content">
+        <h2>One parent identity.<br><em>Multiple ways to grow.</em></h2>
+        <p>Maxwell Enterprises is the parent identity for a focused portfolio of businesses. Each division has its own purpose, while sharing one commitment: useful offerings, thoughtful service and a better customer experience.</p>
+      </div>
+    </section>
+
+    <section class="divisions section-wrap" id="divisions">
+      <div class="section-heading">
+        <div><div class="section-label">02 / OUR BUSINESSES</div><h2>Explore our <em>divisions.</em></h2></div>
+        <p>Three distinct offerings.<br>One connected ecosystem.</p>
+      </div>
+      <div class="division-grid">
+        <article class="division-card digital">
+          <div class="card-top"><span class="card-number">01</span><span class="card-icon">✳</span></div>
+          <div class="card-content"><p class="card-kicker">LEARN · DISCOVER · USE</p><h3>Digital<br>Products</h3><p>Useful digital resources and products designed to help people learn, create and work smarter.</p><a href="digital-products/" class="card-link">Explore division <span>↗</span></a></div>
+          <div class="card-art art-digital"><span>01</span><span>IDEAS → ACTION</span></div>
+        </article>
+        <article class="division-card instagram">
+          <div class="card-top"><span class="card-number">02</span><span class="card-icon">◎</span></div>
+          <div class="card-content"><p class="card-kicker">STRATEGY · CONTENT · GROWTH</p><h3>Instagram<br>Services</h3><p>Creative and strategic support to help brands build a stronger, more consistent social presence.</p><a href="instagram-services/" class="card-link">Explore division <span>↗</span></a></div>
+          <div class="card-art art-instagram"><span>02</span><span>MAKE YOUR MARK</span></div>
+        </article>
+        <article class="division-card luxeglam">
+          <div class="card-top"><span class="card-number">03</span><span class="card-icon">◇</span></div>
+          <div class="card-content"><p class="card-kicker">STYLE · DETAILS · EVERYDAY</p><h3>LuxeGlam</h3><p>Accessories that bring a little more character and style to everyday looks.</p><a href="luxeglam/" class="card-link">Explore division <span>↗</span></a></div>
+          <div class="card-art art-luxe"><span>03</span><span>THE FINISHING TOUCH</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="section-label">03 / OUR APPROACH</div>
+      <p>Different ventures.<br><em>A shared standard.</em></p>
+      <span>Built with purpose. Growing one step at a time.</span>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span>MAXWELL <b>ENTERPRISES</b></span></a>
+      <p>Building a connected ecosystem<br>of customer-focused businesses.</p>
+      <a class="footer-top" href="#home">BACK TO TOP ↑</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Maxwell Enterprises</span><span>Built for what's next.</span></div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
